@@ -32,7 +32,3 @@ huntercmiller();
 <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&pause=700&color=FFFFFF&center=true&vCenter=true&width=435&height=70&lines=Hey%2C+Im+Hunter+Miller.;Welcome+To+My+Profile!" alt="Typing SVG" /></a>
 </p>
-
-<p align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=huntercmiller&theme=apprentice" />
-</p>
